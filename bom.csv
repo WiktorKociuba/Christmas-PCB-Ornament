@@ -1,0 +1,13 @@
+B2B-XH-A;Designator;Part number;Quantity;Designation;Link;Cost [$]
+1;C1, C4;0805b104k500ct;2;100n;https://www.tme.eu/pl/details/0805b104k500ct/kondensatory-mlcc-smd/walsin/;0.5
+2;C3;0805b105k160ct;1;1u;https://www.tme.eu/pl/details/0805b105k160ct/kondensatory-mlcc-smd/walsin/;0.56
+3;C5;CC0805KRX7R9BB103;1;10n;https://www.tme.eu/pl/details/cc0805krx7r9bb103/kondensatory-mlcc-smd/yageo/;0.11
+4;D1, D2, D3, D4, D5, D6, D7, D8, D9, D10;OF-SMD2012B;10;LED;https://www.tme.eu/pl/details/of-smd2012b/diody-led-smd-kolorowe/optoflash/;0.85
+5;J1;B2B-XH-A;1;Conn_01x02_Pin;https://www.tme.eu/pl/details/b2b-xh-a/zlacza-sygnalowe-raster-2-50mm/jst/b2b-xh-a-lf-sn/;0.09
+6;R1;ERJ6GEYJ102V;1;1k;https://www.tme.eu/pl/details/erj6geyj102v/rezystory-smd/panasonic/;0.09
+7;R2;WR08X4701FTL;1;470;https://www.tme.eu/pl/details/wr08x4701ftl/rezystory-smd/walsin/;0.06
+8;RV1;T93YA50K;1;50k;https://www.tme.eu/pl/details/t93ya50k/potencjometry-tht-wieloobrotowe-3-8-cala/vishay/t93ya503kt20/;2.13
+9;U1;NE555P;1;NE555P;https://www.tme.eu/pl/details/ne555p/uklady-watchdog-i-reset/texas-instruments/;0.91
+10;U2;CD4017BE;1;4017;https://www.tme.eu/pl/details/cd4017be/liczniki-dzielniki/texas-instruments/;1.71
+11;PCB;-;5;-;jlcpcb.com;4
+;;;;;Total;11.01

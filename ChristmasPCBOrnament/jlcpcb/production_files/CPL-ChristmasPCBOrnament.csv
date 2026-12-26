@@ -1,0 +1,22 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,132.69,-135.85,0.0,top
+C3,1u,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,132.8375,-121.28,0.0,top
+C4,100n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,120.32,-116.77,180.0,top
+C5,10n,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,138.53,-135.9,180.0,top
+D1,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,122.9825,-81.16,180.0,top
+D10,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.375,-138.58,180.0,top
+D2,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,129.8725,-81.26,180.0,top
+D3,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.3325,-85.386437,180.0,top
+D4,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.335,-95.88,180.0,top
+D5,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.2425,-101.93,180.0,top
+D6,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.375,-108.28,180.0,top
+D7,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.375,-116.74,180.0,top
+D8,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.375,-123.96,180.0,top
+D9,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,126.375,-131.24,180.0,top
+H1,MountingHole,MountingHole_3.2mm_M3,126.135,-71.275,0.0,top
+J1,Conn_01x02_Pin,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,120.075,-108.465,90.0,top
+R1,1k,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,132.7,-139.27,0.0,top
+R2,470,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,132.92,-116.7,0.0,top
+RV1,50k,Potentiometer_Vishay_T93YA_Vertical,131.59,-108.61,-90.0,top
+U1,NE555P,DIP-8_W7.62mm,135.515,-128.2,180.0,top
+U2,4017,DIP794W53P254L1930H508Q16N,118.1,-128.41,0.0,top
